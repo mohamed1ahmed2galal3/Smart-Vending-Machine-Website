@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>SmartVend - Home</title>
+
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/home.css">
+</head>
+<body>
+    <div class="d-flex flex-column min-vh-100">
+
+    <!-- Navbar -->
+    <header class="sticky-top border-bottom bg-white bg-opacity-50 blurred-bg py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="d-flex align-items-center gap-3">
+            <div class="d-flex align-items-center justify-content-center rounded bg-primary-light" style="width:40px; height:40px;">
+                <span class="material-symbols-outlined fs-3 primary">local_mall</span>
+            </div>
+            <h2 class="fw-bold m-0">SmartVend</h2>
+            </div>
+            <button class="btn btn-light d-flex align-items-center gap-2">
+            <span class="material-symbols-outlined">support_agent</span>
+            <span class="d-none d-sm-inline">Help</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow-1 py-5">
+        <div class="container">
+
+            <!-- Status Chip -->
+            <div class="mb-4 d-flex justify-content-center justify-content-sm-start">
+                <div class="d-inline-flex align-items-center gap-2 border rounded-pill px-3 py-1 bg-primary-light border-primary">
+                    <span class="material-symbols-outlined text-primary fs-5">check_circle</span>
+                    <span class="small">Machine ID Confirmed: <span class="font-monospace text-opacity-75">#VM-4029</span></span>
+                </div>
+            </div>
+
+            <!-- Hero Section -->
+            <div class="row align-items-center g-5">
+                <!-- Text Content -->
+                <div class="col-lg-6 text-center text-lg-start">
+                    <h1 class="display-4 fw-bold mb-3">Buy Your Favorite Snack in <span class="gradient-text">Seconds</span></h1>
+                    <p class="lead text-muted mb-4">Select, pay, and enjoy. No app download required. Scan the QR code, select your items, and snack away. It's that easy.</p>
+                    <div class="d-flex flex-column flex-sm-row gap-3 mb-3 justify-content-center justify-content-lg-start">
+                    <button class="btn btn-primary-custom btn-lg d-flex align-items-center gap-2">
+                        Start Purchase
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                    <button class="btn btn-outline-secondary btn-lg">View Menu</button>
+                    </div>
+                    <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start small text-muted">
+                    <div class="d-flex align-items-center gap-1">
+                        <span class="material-symbols-outlined fs-6">credit_card</span> Contactless Pay
+                    </div>
+                    <div class="d-flex align-items-center gap-1">
+                        <span class="material-symbols-outlined fs-6">bolt</span> Instant Dispense
+                    </div>
+                    </div>
+                </div>
+
+            <!-- Hero Image -->
+                <div class="col-lg-6 d-flex justify-content-center justify-content-lg-end position-relative">
+                    <div class="position-absolute top-50 start-50 translate-middle rounded-circle" style="width: 120%; height:120%; background-color: rgba(43,238,108,0.2); filter: blur(100px); z-index:-1;"></div>
+                    <div class="rounded-3 overflow-hidden shadow" style="max-width:500px; aspect-ratio:1/1; background-color:#e5e7eb;">
+                    <div style="width:500px; height:500px; background-image:url('Images/unnamed.png'); background-size:cover; background-position:center;"></div>
+                    <!-- <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(135deg, rgba(0,0,0,0.1), transparent);"></div> -->
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-auto border-top py-4 footer-bg">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center text-center text-sm-start gap-3">
+            <p class="small text-muted mb-0">© 2024 SmartVend Inc. | v1.0.2</p>
+            <div class="d-flex gap-3">
+            <a href="#" class="text-decoration-none small text-muted">Terms of Service</a>
+            <a href="#" class="text-decoration-none small text-muted">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    </div>
+
+  <!-- Bootstrap JS -->
+  <script src="JS/bootstrap.bundle.min.js"></script>
+</body>
+</html>
